@@ -1,0 +1,8 @@
+SCALING WITH RESPECT TO PARENTS
+https://answers.unity.com/questions/147816/how-to-avoid-scaling-heritage-when-parenting.html
+
+https://stackoverflow.com/questions/14776584/git-how-to-turn-a-clone-into-a-new-branch
+
+https://stackoverflow.com/questions/18200248/cloning-a-repo-from-someone-elses-github-and-pushing-it-to-a-repo-on-my-github
+
+https://www.freecodecamp.org/news/how-to-delete-a-git-branch-both-locally-and-remotely/#:~:text=Delete%20a%20branch%20with%20git%20branch%20%2Dd%20.&text=The%20%2Dd%20option%20will%20delete,branch%20is%20now%20deleted%20locally.
